@@ -1,9 +1,3 @@
 # KGC
 
-This repository accompanies a manuscript currently under review.
-
-To preserve the integrity of the review process and to follow the applicable submission policy, the implementation, data-processing scripts, and trained model artifacts are not publicly available at this stage. The repository is intentionally maintained as a placeholder during review.
-
-Upon publication of the paper, we plan to release the code and relevant resources here, subject to any licensing, data-use, and institutional requirements.
-
-Thank you for your interest and understanding.
+Our initial submission did not include the source code. We are nevertheless fully prepared to share it: the complete software stack-the deep-learning training code, the evaluation/test code, the real-time control and deployment code that runs on the exoskeleton, and the metabolic-cost and surface-EMG analysis pipelines-can be sent to the editors and reviewers immediately upon request. Upon acceptance, we will deposit the code in a public repository.
